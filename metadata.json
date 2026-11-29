@@ -1,0 +1,6 @@
+{
+  "name": "AURORA ASTRA",
+  "description": "Beyond the Screen — An immersive 3D electric hypercar brand experience, interactive vehicle configurator, and cinematic product journey.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
